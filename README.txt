@@ -1,1 +1,1 @@
-My Gym v0.2.6.1 — consulta durante treino, edição e exclusão de treinos. Faça backup e substitua index.html e sw.js. Histórico preservado.
+My Gym v0.2.6.2 — treino guiado. Substitua index.html e sw.js. Faça backup antes.
