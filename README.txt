@@ -1,1 +1,2 @@
-My Gym v0.2.6.3 — calendário e alerta sonoro. Substituir index.html e sw.js.
+My Gym v0.2.6.4
+Publique index.html, sw.js e version.json juntos. Preserve manifest e icones.
